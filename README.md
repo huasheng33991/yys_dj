@@ -104,6 +104,10 @@
 - **简称管理**：为式神添加自定义叫法（如「驴」「花卷」），搜索与识别都会识别这些简称；
 - 支持「导出全部 / 导入 / 覆盖恢复」，用于备份与迁移。
 
+> **用 AI Skill 自动生成导图 JSON（推荐）**：已开源 [douji-daotu-generator](https://github.com/huasheng33991/douji-daotu-generator) skill。安装 skill 后，把斗技攻略图（长图/截图/海报）或文字版攻略（PDF / Word / TXT / 思维导图导出图）交给支持的 AI Agent，并说「生成导图」即可自动生成可导入的导图 JSON。
+>
+> 使用方法：将 `douji-daotu-generator` 文件夹复制到你的 Agent skills 目录（如 `~/.zcode/skills/` 或 `~/.claude/skills/`），重启/刷新后对 Agent 说「根据这张攻略图生成导图 json」（可附上斗技助手安装目录）。生成后在斗技助手「对局导图 → 导入」选择该 JSON，确认后设为生效组即可。
+
 ## 9. 战报搜索
 
 多条件检索全部已保存战报：我方 / 对方 / Ban 式神（支持式神名、简称、ID，可多个叠加）、胜负过滤。结果与对局历史同构，可删除单条，分页浏览。
